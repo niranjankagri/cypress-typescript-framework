@@ -47,7 +47,7 @@
     "zod": "4.6.7"
   },
   "overrides": {
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.10",
     "mocha": {
       "glob": "14.0.7"
     }

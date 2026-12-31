@@ -49,7 +49,7 @@
   "overrides": {
     "minimatch": "^11.0.25",
     "mocha": {
-      "glob": "14.0.7"
+      "glob": "^15.0.14"
     }
   }
 }
